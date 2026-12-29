@@ -1,0 +1,9 @@
+# Copy to deploy/config.toml and adjust. Paths are inside the container.
+server = "teamspeak6:9987"
+nickname = "MusicBot"
+# channel = "Music"
+identity_file = "/data/identity.json"
+server_password_file = "/config/server-password"
+cookies_file = "/config/cookies.txt"
+# Optional picture: put it next to this file as deploy/avatar.png.
+avatar_file = "/config/avatar.png"

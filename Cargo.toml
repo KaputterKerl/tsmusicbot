@@ -1,0 +1,21 @@
+[package]
+name = "tsmusicbot"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+description = "Minimal TeamSpeak music bot controlled by chat commands"
+
+[dependencies]
+anyhow = "1"
+audiopus = "0.3.0-rc.0"
+md5 = "0.8"
+futures = "0.3"
+tokio = { version = "1", features = ["io-util", "macros", "process", "rt-multi-thread", "signal", "sync", "time"] }
+tracing-subscriber = "0.3"
+tsclientlib = { git = "https://github.com/ReSpeak/tsclientlib", rev = "ee3bc6f45a7137db7793ba5593a321df400d53e5", default-features = false }
+tsproto-packets = { git = "https://github.com/ReSpeak/tsclientlib", rev = "ee3bc6f45a7137db7793ba5593a321df400d53e5" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.9"
+rand = "0.9"

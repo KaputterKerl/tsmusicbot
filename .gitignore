@@ -1,0 +1,7 @@
+/target
+/deploy/config.toml
+/deploy/avatar.png
+*.identity
+identity.json
+cookies.txt
+server-password

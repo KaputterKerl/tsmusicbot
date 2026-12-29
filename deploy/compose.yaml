@@ -1,0 +1,23 @@
+# Outgoing connections only: no ports are published.
+services:
+  bot:
+    image: tsmusicbot:latest
+    container_name: musicbot
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp:size=200m,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 1g
+    cpus: 1
+    pids_limit: 100
+    volumes:
+      - ./config:/config:ro
+      - ./data:/data
+    networks: [teamspeak]
+networks:
+  teamspeak:
+    name: teamspeak_ts
+    external: true

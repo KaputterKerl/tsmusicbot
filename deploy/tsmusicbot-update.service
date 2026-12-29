@@ -1,0 +1,8 @@
+[Unit]
+Description=Rebuild the music bot
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/stack/musicbot/update.sh
